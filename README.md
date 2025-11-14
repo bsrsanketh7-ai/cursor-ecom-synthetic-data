@@ -1,0 +1,1 @@
+# cursor-ecom-synthetic-data
